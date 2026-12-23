@@ -38,8 +38,6 @@ h1{font-size:clamp(46px,7vw,76px);line-height:1;letter-spacing:-.02em}
 .cell em{font:italic 450 clamp(56px,8vw,96px)/.9 NewsI,Georgia,serif;display:block}
 .cell b{font-weight:500;font-size:16px;display:block;margin-top:14px}
 .au{color:#dbe4ff;margin-top:26px;max-width:72ch}
-#lines{display:block;width:100%;height:clamp(150px,20vw,230px);margin-top:36px}
-.cap{color:var(--sky);font-size:14px;padding-block:14px 30px}
 section.w{padding-block:clamp(48px,7vw,88px);border-top:1px solid var(--line)}
 #papers{border:0}
 #data h2{font-size:clamp(27px,3vw,34px);line-height:1.15}
@@ -70,6 +68,12 @@ address{font-style:normal}
 .hero{grid-template-columns:minmax(0,1fr)}.photo{order:-1;width:190px}
 dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:18px}nav{gap:0 20px}
 }
+.dsg{margin:clamp(36px,5vw,60px) 0 0;padding:clamp(30px,4vw,44px) 0 clamp(36px,5vw,56px);border-top:1px solid #4a63b8;display:grid;grid-template-columns:250px minmax(0,1fr);gap:32px clamp(36px,6vw,80px);align-items:center}
+.dsg b{font-weight:600;display:block}.dsg svg{display:block}.ppl{width:210px}.ppl+p{margin-top:18px;font-size:16px;line-height:1.45;color:#dbe5ff}.ppl+p b{color:#fff}
+.tr{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px;align-items:center;font-size:16px;line-height:1.3;margin-bottom:24px}.tl{width:100%}
+.lg{display:flex;flex-wrap:wrap;gap:10px 28px;font-size:15px;color:#dbe5ff}.lg span{display:flex;align-items:center;gap:9px}.lg svg{width:22px;height:22px}.lg span:first-child svg{width:16px}
+.dsg figcaption{grid-column:1/-1;font-size:15px;line-height:1.5;color:#dbe5ff}
+@media(max-width:760px){.dsg,.tr{grid-template-columns:minmax(0,1fr)}.tr{gap:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -90,8 +94,10 @@ dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:18px}nav{gap:0 2
 <div class="band" id="publications"><div class="w">
 <div class="t"><div><p class="k">Publications</p><h2>Herpes Zoster Vaccination and Cognitive Decline: A Quasi-Experimental Study</h2></div><p class="cell"><em>Cell</em><b>Conditionally accepted</b></p></div>
 <p class="au">with Lilac Zihui Zhao (joint first author), Jonathan Rodean, Matthew Leipzig, Reid Dale, Nicole M. Gatto, Anna S. Tiefenbacher and Pascal Geldsetzer</p>
-<svg id="lines" role="img" aria-label="Illustration: horizontal lines stand for people followed over time, and a dot on each line marks the date of vaccination"></svg>
-<p class="cap">Each line is a person followed over time; each dot is a vaccination. Illustration, not study data.</p>
+<figure class="dsg"><div><svg class="ppl" viewBox="8 0 264 154" aria-hidden="true"><g transform="translate(72 4) scale(0.95)" fill="#4a63b8"><circle cy="9" r="11.500"/><path d="M-15 24h30a6 6 0 0 1 6 6v38a4.500 4.500 0 0 1-9 0V36h-1v80a5 5 0 0 1-10 0V74h-2v42a5 5 0 0 1-10 0V36h-1v32a4.500 4.500 0 0 1-9 0V30a6 6 0 0 1 6-6z"/></g><g transform="translate(140 4) scale(0.95)" fill="#4a63b8"><circle cy="9" r="11.500"/><path d="M-11 24h22l13 47h-13v45a5 5 0 0 1-10 0V71h-2v45a5 5 0 0 1-10 0V71h-13z"/><path d="M-13 28l-12 36M13 28l12 36" stroke="#4a63b8" stroke-width="7" stroke-linecap="round"/></g><g transform="translate(208 4) scale(0.95)" fill="#4a63b8"><circle cy="9" r="11.500"/><path d="M-15 24h30a6 6 0 0 1 6 6v38a4.500 4.500 0 0 1-9 0V36h-1v80a5 5 0 0 1-10 0V74h-2v42a5 5 0 0 1-10 0V36h-1v32a4.500 4.500 0 0 1-9 0V30a6 6 0 0 1 6-6z"/></g><g transform="translate(38 24) scale(1.05)" fill="#a9c1ff"><circle cy="9" r="11.500"/><path d="M-11 24h22l13 47h-13v45a5 5 0 0 1-10 0V71h-2v45a5 5 0 0 1-10 0V71h-13z"/><path d="M-13 28l-12 36M13 28l12 36" stroke="#a9c1ff" stroke-width="7" stroke-linecap="round"/></g><g transform="translate(106 24) scale(1.05)" fill="#dbe5ff"><circle cy="9" r="11.500"/><path d="M-15 24h30a6 6 0 0 1 6 6v38a4.500 4.500 0 0 1-9 0V36h-1v80a5 5 0 0 1-10 0V74h-2v42a5 5 0 0 1-10 0V36h-1v32a4.500 4.500 0 0 1-9 0V30a6 6 0 0 1 6-6z"/></g><g transform="translate(174 24) scale(1.05)" fill="#a9c1ff"><circle cy="9" r="11.500"/><path d="M-11 24h22l13 47h-13v45a5 5 0 0 1-10 0V71h-2v45a5 5 0 0 1-10 0V71h-13z"/><path d="M-13 28l-12 36M13 28l12 36" stroke="#a9c1ff" stroke-width="7" stroke-linecap="round"/></g><g transform="translate(242 24) scale(1.05)" fill="#dbe5ff"><circle cy="9" r="11.500"/><path d="M-15 24h30a6 6 0 0 1 6 6v38a4.500 4.500 0 0 1-9 0V36h-1v80a5 5 0 0 1-10 0V74h-2v42a5 5 0 0 1-10 0V36h-1v32a4.500 4.500 0 0 1-9 0V30a6 6 0 0 1 6-6z"/></g></svg><p><b>Adult Changes in Thought Study</b>Seattle, 1994 to 2024</p></div>
+<div><div class="tr"><b>Earlier vaccination</b><svg class="tl" viewBox="0 0 560 48" aria-hidden="true"><path d="M0 24H550M541 16l10 8-10 8" stroke="#fff" stroke-width="2.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="34" cy="24" r="9" fill="#a9c1ff"/><g transform="translate(110 24)"><circle r="21" fill="#e5553d"/><g transform="rotate(45)" stroke="#fff" stroke-width="2.200" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 7V14M-4-7h8V4L1.500 7h-3L-4 4zM0-7v-5M-4-13h8M-4-2h3.500M-4 1.500h3.500"/></g></g><circle cx="186" cy="24" r="9" fill="#a9c1ff"/><circle cx="262" cy="24" r="9" fill="#a9c1ff"/><circle cx="338" cy="24" r="9" fill="#a9c1ff"/><circle cx="414" cy="24" r="9" fill="#a9c1ff"/><circle cx="490" cy="24" r="9" fill="#a9c1ff"/></svg></div><div class="tr"><b>Later vaccination</b><svg class="tl" viewBox="0 0 560 48" aria-hidden="true"><path d="M0 24H550M541 16l10 8-10 8" stroke="#fff" stroke-width="2.500" fill="none" stroke-linecap="round" stroke-linejoin="round"/><circle cx="34" cy="24" r="9" fill="#a9c1ff"/><circle cx="110" cy="24" r="9" fill="#a9c1ff"/><circle cx="186" cy="24" r="9" fill="#a9c1ff"/><circle cx="262" cy="24" r="9" fill="#a9c1ff"/><g transform="translate(338 24)"><circle r="21" fill="#e5553d"/><g transform="rotate(45)" stroke="#fff" stroke-width="2.200" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 7V14M-4-7h8V4L1.500 7h-3L-4 4zM0-7v-5M-4-13h8M-4-2h3.500M-4 1.500h3.500"/></g></g><circle cx="414" cy="24" r="9" fill="#a9c1ff"/><circle cx="490" cy="24" r="9" fill="#a9c1ff"/></svg></div>
+<p class="lg"><span><svg viewBox="-10 -10 20 20" aria-hidden="true"><circle r="8" fill="#a9c1ff"/></svg>Cognitive test, every two years</span><span><svg viewBox="-22 -22 44 44" aria-hidden="true"><circle r="21" fill="#e5553d"/><g transform="rotate(45)" stroke="#fff" stroke-width="2.200" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 7V14M-4-7h8V4L1.500 7h-3L-4 4zM0-7v-5M-4-13h8M-4-2h3.500M-4 1.500h3.500"/></g></svg>Shingles vaccination</span></p></div>
+<figcaption>Study design: the same people are tested repeatedly, before and after a vaccination received at different times. Schematic, no results shown.</figcaption></figure>
 </div></div>
 <section class="w row" id="papers"><h2>Working papers</h2><div>
 <article><h3>Schools or Neighborhoods? Childhood Exposure Effects in the Absence of School Catchment Areas</h3><p>Earlier version: <a href="https://ideas.repec.org/p/bon/boncrc/crctr224_2025_618.html">CRC TR 224 Discussion Paper No. 618, 2025</a></p></article>
@@ -112,21 +118,5 @@ dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:18px}nav{gap:0 2
 </dl></section>
 </main>
 <footer id="contact"><div class="w row"><h2>Contact</h2><address>Heidelberg Institute of Global Health (HIGH)<br>Heidelberg University Hospital<br>Im Neuenheimer Feld 130.3<br>69120 Heidelberg, Germany<br><a class="mail" href="mailto:linxi101@stanford.edu">linxi101@stanford.edu</a></address></div></footer>
-<script>
-{
-const s=document.getElementById('lines');
-const draw=()=>{
-  const W=s.clientWidth,H=s.clientHeight,n=15;let seed=11,o='';
-  const r=()=>(seed=seed*16807%2147483647)/2147483647;
-  s.setAttribute('viewBox',`0 0 ${W} ${H}`);
-  for(let i=0;i<n;i++){
-    const y=8+i*(H-16)/(n-1),a=r()*W*.16,b=W-r()*W*.12,x=W*(.24+.5*i/(n-1))+(r()-.5)*W*.09;
-    o+=`<path d="M${a} ${y}H${x}" stroke="#5c76c9" stroke-width="1.5"/><path d="M${x} ${y}H${b}" stroke="#fff" stroke-width="1.5"/><circle cx="${x}" cy="${y}" r="5" fill="#ff8069"/>`;
-  }
-  s.innerHTML=o;
-};
-const ro=new ResizeObserver(draw);ro.observe(s);
-}
-</script>
 </body>
 </html>
